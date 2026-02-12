@@ -1,8 +1,8 @@
 cask "shelf" do
-  version "1.0.0"
-  sha256 "7708d2d2ea27fde3a6590c520e224b06bfd03f66e49c0a251e117742efee61f2"
+  version "1.0.2"
+  sha256 "535db2c88a2d43ca3694b17b90d9bda79ee94df3b2688697bf7ced0f803d3a54"
 
-  url "https://github.com/f/shelf/releases/download/v1.0.0/Shelf.dmg"
+  url "https://github.com/f/shelf/releases/download/v1.0.2/Shelf.dmg"
   name "Shelf"
   desc "Your macOS dock, powered up. Floating shelves for apps, links, and snippets."
   homepage "https://github.com/f/shelf"
